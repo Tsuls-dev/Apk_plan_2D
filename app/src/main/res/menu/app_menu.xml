@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/app_drawer_menu"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_my_creation"
+            android:icon="@drawable/ic_folder_24"
+            android:title="My Creation" />
+        <item
+            android:id="@+id/nav_rate_app"
+            android:icon="@drawable/ic_star_24"
+            android:title="Rate App" />
+        <item
+            android:id="@+id/nav_more_apps"
+            android:icon="@drawable/ic_apps_24"
+            android:title="More Apps" />
+        <item
+            android:id="@+id/nav_remove_ads"
+            android:icon="@drawable/ic_ad_off_24"
+            android:title="Remove Ads" />
+        <item
+            android:id="@+id/nav_privacy_policy"
+            android:icon="@drawable/ic_shield_24"
+            android:title="Privacy Policy" />
+        <item
+            android:id="@+id/nav_share_app"
+            android:icon="@drawable/ic_share_24"
+            android:title="Share App" />
+        <item
+            android:id="@+id/nav_deconnexion"
+            android:icon="@drawable/ic_logout"
+            android:title="Logout" />
+        <item
+            android:id="@+id/nav_exit"
+            android:icon="@drawable/ic_exit_to_app_24"
+            android:title="Exit" />
+
+
+    </group>
+</menu>

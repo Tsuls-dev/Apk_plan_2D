@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_line"
+        android:icon="@drawable/ic_line_art"
+        android:title="Line" />
+
+    <item
+        android:id="@+id/nav_rectangle"
+        android:icon="@drawable/ic_rectangle_filled"
+        android:title="Rectangle" />
+
+    <item
+        android:id="@+id/nav_select"
+        android:icon="@drawable/select_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+        android:title="Select" />
+
+    <item
+        android:id="@+id/nav_rooms"
+        android:icon="@drawable/ic_home_city"  android:title="Rooms" />
+
+    <item
+        android:id="@+id/nav_kitchen"
+        android:icon="@drawable/ic_kitchen_solid"
+        android:title="Misc." />
+</menu>

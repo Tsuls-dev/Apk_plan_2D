@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#E6E6E6</color>
+    <color name="white2">@android:color/background_light</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="red">#FF5252</color>
+    <color name="cyan">#FDE1BC</color>
+
+    <color name="dsa_primary">#1976D2</color>
+    <color name="dsa_primary_dark">#0D47A1</color>
+
+    <color name="dsa_secondary">#019C98</color>
+    <color name="dsa_secondary_dark">#ACD7E5</color>
+    <color name="dsa_background">#F5F5F5</color>
+    <color name="bottom_nav_blue">#007AFF</color>
+
+
+</resources>
+
+
+

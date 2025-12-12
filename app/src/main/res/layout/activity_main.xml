@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <HorizontalScrollView
+        android:id="@+id/top_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:background="#00BCD4"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnHome"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_action_home"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Retour à l'accueil"
+                android:layout_marginEnd="12dp"
+                app:tint="@color/black" />
+
+            <Button
+                android:id="@+id/btnModifier"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/black"
+                android:textColor="@color/white"
+                android:text="Modifier Éléments"
+                android:layout_marginEnd="12dp"/>
+
+            <Button
+                android:id="@+id/btnCopier"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Copier"
+                android:backgroundTint="@color/black"
+                android:textColor="@color/white"
+                android:layout_marginEnd="12dp"/>
+
+            <Button
+                android:id="@+id/btnColler"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Coller"
+                android:backgroundTint="@color/black"
+                android:textColor="@color/white"
+                android:layout_marginEnd="12dp"/>
+
+            <Button
+                android:id="@+id/btnSupprimer"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Supprimer"
+                android:backgroundTint="@color/black"
+                android:textColor="@color/white"
+                android:layout_marginEnd="12dp"/>
+
+            <Button
+                android:id="@+id/btnExporter"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Exporter"
+                android:backgroundTint="@color/black"
+                android:textColor="@color/white"
+                android:layout_marginEnd="12dp"/>
+
+            <Button
+                android:id="@+id/btnCharger"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Charger Plan"
+                android:backgroundTint="@color/black"
+                android:textColor="@color/white"
+                android:layout_marginEnd="16dp"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <com.example.planactivity.PanelPlanView
+        android:id="@+id/panelPlan"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@+id/top_action_bar"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_control_bar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <HorizontalScrollView
+        android:id="@+id/bottom_control_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:background="#E0E0E0"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/btnGenerer"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GÉNÉRER LE PLAN"
+                android:textColor="#000"
+                android:backgroundTint="#00BCD4"
+                android:layout_marginEnd="24dp"/>
+
+            <EditText
+                android:id="@+id/txtNbChambres"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:hint="Chambres"
+                android:textSize="14sp"
+                android:layout_marginEnd="8dp"
+                android:inputType="number"
+                android:padding="8dp"
+                android:textColor="@color/black"
+                android:background="@drawable/edittext_bg"/>
+
+            <EditText
+                android:id="@+id/txtNbPortes"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:hint="Portes"
+                android:textSize="14sp"
+                android:layout_marginEnd="8dp"
+                android:inputType="number"
+                android:padding="8dp"
+                android:textColor="@color/black"
+                android:background="@drawable/edittext_bg"/>
+
+            <EditText
+                android:id="@+id/txtNbFenetres"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:hint="Fenêtres"
+                android:textSize="14sp"
+                android:layout_marginEnd="8dp"
+                android:inputType="number"
+                android:textColor="@color/black"
+                android:padding="8dp"
+                android:background="@drawable/edittext_bg"/>
+
+            <EditText
+                android:id="@+id/txtNbWC"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:hint="WC"
+                android:textSize="14sp"
+                android:layout_marginEnd="8dp"
+                android:inputType="number"
+                android:textColor="@color/black"
+                android:padding="8dp"
+                android:background="@drawable/edittext_bg"/>
+
+            <EditText
+                android:id="@+id/txtNbSDB"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:hint="SDB"
+                android:textSize="14sp"
+                android:layout_marginEnd="16dp"
+                android:inputType="number"
+                android:textColor="@color/black"
+                android:padding="8dp"
+                android:background="@drawable/edittext_bg"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

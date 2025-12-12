@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">PlanActivity</string>
+
+    <string-array name="placeholder_quantities">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+
+    <string-array name="wall_thickness_options">
+        <item>Half Brick</item>
+        <item>One Brick</item>
+        <item>One and Half Brick</item>
+    </string-array>
+
+    <string-array name="bar_diameter_options">
+        <item>10mm</item>
+        <item>12mm</item>
+        <item>16mm</item>
+        <item>20mm</item>
+    </string-array>
+</resources>

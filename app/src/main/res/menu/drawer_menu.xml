@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_dashboard" android:title="🏠 Dashboard"/>
+    <item android:id="@+id/menu_plans" android:title="🖊️ Mes Plans"/>
+    <item android:id="@+id/menu_photo" android:title="📸 Photo → Générer Plan"/>
+    <item android:id="@+id/menu_settings" android:title="⚙️ Paramètres"/>
+</menu>
